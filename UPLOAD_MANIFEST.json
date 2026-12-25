@@ -1,0 +1,1261 @@
+{
+  "source_folder": "C:\\Users\\26941\\Desktop\\电商商品评论数据挖掘与产品质量管理系统-提交包",
+  "repo_name_suggestion": "ecommerce-review-quality-system",
+  "source_files": 307,
+  "omitted_local_files": [
+    "02-产品源代码/backend/target/classes/application.yml",
+    "02-产品源代码/backend/target/classes/com/qr/client/AlgoClient$1.class",
+    "02-产品源代码/backend/target/classes/com/qr/client/AlgoClient.class",
+    "02-产品源代码/backend/target/classes/com/qr/config/Auth.class",
+    "02-产品源代码/backend/target/classes/com/qr/controller/ApiController.class",
+    "02-产品源代码/backend/target/classes/com/qr/controller/Errors.class",
+    "02-产品源代码/backend/target/classes/com/qr/QrApplication.class",
+    "02-产品源代码/backend/target/classes/com/qr/repository/Store.class",
+    "02-产品源代码/backend/target/classes/com/qr/service/AlertService.class",
+    "02-产品源代码/backend/target/classes/com/qr/service/Bootstrap.class",
+    "02-产品源代码/backend/target/classes/com/qr/service/ImportService.class",
+    "02-产品源代码/backend/target/classes/com/qr/service/MiningService.class",
+    "02-产品源代码/backend/target/classes/com/qr/service/QueryService.class",
+    "02-产品源代码/backend/target/classes/schema.sql",
+    "02-产品源代码/backend/target/test-classes/com/qr/StoreIntegrationTest.class",
+    "02-产品源代码/backend/target/test-classes/mockito-extensions/org.mockito.plugins.MockMaker",
+    "03-可运行成品/offline/.env",
+    "03-可运行成品/offline/logs/startup-20261211-131947.log",
+    "03-可运行成品/offline/logs/startup-20261211-132214.log",
+    "03-可运行成品/offline/logs/startup-20261211-133958.log",
+    "03-可运行成品/offline/logs/startup-20261213-165533.log"
+  ],
+  "release_only": [
+    "03-可运行成品/qr-images.tar"
+  ],
+  "files": {
+    "00-请先读我.md": {
+      "bytes": 6354,
+      "sha256": "554a6cee81c572efae13d81d5e1b421ca4eafbcb770c56993a8e65f509288dfb"
+    },
+    "01-设计说明书/电商商品评论数据挖掘与产品质量管理系统-软件需求规格说明书（最新版）.docx": {
+      "bytes": 2058738,
+      "sha256": "378763e92f53d2c9f7e6f4c183e478c2d53463c01ff5a55f6cfd0a7b75b6f007"
+    },
+    "01-设计说明书/电商商品评论数据挖掘与产品质量管理系统-软件需求规格说明书（最新版）.pdf": {
+      "bytes": 2102667,
+      "sha256": "bc6df62722e33128c0e999df28a7647a1e283f6c09a8cff264ed9a27ff70f5db"
+    },
+    "02-产品源代码/.env.example": {
+      "bytes": 224,
+      "sha256": "1caace89a6e231beececa2bd7f8ba31d90d8fc3f22801d5c47778a0757d68ff9"
+    },
+    "02-产品源代码/.gitignore": {
+      "bytes": 1017,
+      "sha256": "df63edbedab25a3d0fdf45da222bbd6ac7ff4b2e4026cf173012702bd2a401a8"
+    },
+    "02-产品源代码/algo/core/__init__.py": {
+      "bytes": 2,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    "02-产品源代码/algo/core/aspect.py": {
+      "bytes": 3921,
+      "sha256": "3fe1fb4c0192937aeacd9811a99bfdd161355a5e2bda74bf4a5e7ada217d7898"
+    },
+    "02-产品源代码/algo/core/fake_rules.py": {
+      "bytes": 5169,
+      "sha256": "715f80e8d4131b251f330baea102947f23c4b09d1f42fc4fd8cfe0efce7e65ba"
+    },
+    "02-产品源代码/algo/core/preprocess.py": {
+      "bytes": 441,
+      "sha256": "5254dcddcbb2633963e42f638ccd681990a4c6dcd962076a43abfa27a7c3f406"
+    },
+    "02-产品源代码/algo/core/qi.py": {
+      "bytes": 2334,
+      "sha256": "d47190dc26f091cf18255d335be34140af33bc2b5a04e86fc2f6c421fd3d3d4b"
+    },
+    "02-产品源代码/algo/core/sentiment.py": {
+      "bytes": 2316,
+      "sha256": "a950c7236e825db6a3f6b9e05bcec133f6644a4a8add93d21633b0c386df40b9"
+    },
+    "02-产品源代码/algo/data/aspect_dict.json": {
+      "bytes": 7044,
+      "sha256": "4e6f2b39835db8886a2b87cd206384b8f738455d657987a1688a718088cf77bc"
+    },
+    "02-产品源代码/algo/Dockerfile": {
+      "bytes": 306,
+      "sha256": "d2fe50b2dc51b8c6c9ed88dc3ff3cc223db9ff66afe9375b6469152416e94073"
+    },
+    "02-产品源代码/algo/main.py": {
+      "bytes": 2584,
+      "sha256": "b2378d3af5360989619c205000f4a4b68d5f2ed73fe6aef3701c0f5ef9a28074"
+    },
+    "02-产品源代码/algo/models/aspect_clf.joblib": {
+      "bytes": 6716408,
+      "sha256": "0bf50b415a6e5a58e011d283a7c1852f79712ce813d5e070334fe55f2820cbaa"
+    },
+    "02-产品源代码/algo/models/sentiment.joblib": {
+      "bytes": 15074861,
+      "sha256": "8af1fcbfd47385382c3f3817ca3744c87e1c9c955c707cf2606b7e5888cc34ae"
+    },
+    "02-产品源代码/algo/requirements.txt": {
+      "bytes": 140,
+      "sha256": "2c98b6964c9f7aada09889abe8e9703e84b9cb616ec09eaa3920b13f3aec108b"
+    },
+    "02-产品源代码/backend/docker/settings.xml": {
+      "bytes": 707,
+      "sha256": "92169efaf9526d3ec6a6368125629b531eaafc06561434226a4debd1137e91dd"
+    },
+    "02-产品源代码/backend/Dockerfile": {
+      "bytes": 340,
+      "sha256": "73765b7829cfe504a190f1cfa04225e2f09f8cf8f6b072fe3d807f7df79b99e7"
+    },
+    "02-产品源代码/backend/pom.xml": {
+      "bytes": 1819,
+      "sha256": "8b65921fb3ebf5e684f1f348f90ffd733051ad049f17bd6023bf3c399257adfc"
+    },
+    "02-产品源代码/backend/src/main/java/com/qr/client/AlgoClient.java": {
+      "bytes": 827,
+      "sha256": "eba6bf6116f4b85957dae6dc9284bb531dd73a4b1ac94582168f1b8c768ecf8a"
+    },
+    "02-产品源代码/backend/src/main/java/com/qr/config/Auth.java": {
+      "bytes": 3117,
+      "sha256": "6acb0572a0d4cba9aad1ed70d1e517fe47029cd5493d1ced27735c0262c13955"
+    },
+    "02-产品源代码/backend/src/main/java/com/qr/controller/ApiController.java": {
+      "bytes": 12346,
+      "sha256": "7be286dd4eccbf2fbdc8274df1e58ab096714b5e70ae6deff930e68969615fa0"
+    },
+    "02-产品源代码/backend/src/main/java/com/qr/controller/Errors.java": {
+      "bytes": 950,
+      "sha256": "57ee881e306b15ca0426fc22484537920f16a4c4542935bde5a0a84f8e7dfc7d"
+    },
+    "02-产品源代码/backend/src/main/java/com/qr/QrApplication.java": {
+      "bytes": 360,
+      "sha256": "3e0928d6d608bd4d95ee1b4804c143091dd7bf11a4d3681dac1b3a7bb86ed80d"
+    },
+    "02-产品源代码/backend/src/main/java/com/qr/repository/Store.java": {
+      "bytes": 1693,
+      "sha256": "1d42932a87c75445ecd5171aeb8d934d464224109a1951e1a239798eee2ac067"
+    },
+    "02-产品源代码/backend/src/main/java/com/qr/service/AlertService.java": {
+      "bytes": 5547,
+      "sha256": "ba0233eb684066f1b7e9b4690b371271f0cc5b7e20d71b90b3703c6392f2cbe4"
+    },
+    "02-产品源代码/backend/src/main/java/com/qr/service/Bootstrap.java": {
+      "bytes": 5825,
+      "sha256": "128848e8be9e52f219f36ebc9e9d5ff5cbd0beb3033bc967e9271842d33b4fe8"
+    },
+    "02-产品源代码/backend/src/main/java/com/qr/service/ImportService.java": {
+      "bytes": 4716,
+      "sha256": "cb75483baed29bf7d360e9e13871edeb0a7d094d041eedf8885e3eabc495c185"
+    },
+    "02-产品源代码/backend/src/main/java/com/qr/service/MiningService.java": {
+      "bytes": 5699,
+      "sha256": "1c17ffaf994b9e724590deadcf670e1fc02791d7c9d6a31044f1040a29254748"
+    },
+    "02-产品源代码/backend/src/main/java/com/qr/service/QueryService.java": {
+      "bytes": 10139,
+      "sha256": "9df25214a489d9b009bba6bed8f6f727c77ce8db056b59cfc9ebdad04053d1dc"
+    },
+    "02-产品源代码/backend/src/main/resources/application.yml": {
+      "bytes": 587,
+      "sha256": "79399b9b34b0a205f9485506fc7d7e1e6450b58dc00f51e9adb1cc1d4f522622"
+    },
+    "02-产品源代码/backend/src/main/resources/schema.sql": {
+      "bytes": 3267,
+      "sha256": "5a6a41e91ee791bc2781c76f5723e98e6224136922ca6dceac01de5119add125"
+    },
+    "02-产品源代码/backend/src/test/java/com/qr/StoreIntegrationTest.java": {
+      "bytes": 2718,
+      "sha256": "6aa62ecf30abcda916ee7ee42cf0fe01e67cc4bcb6c747233ca6b57520595b33"
+    },
+    "02-产品源代码/backend/src/test/resources/mockito-extensions/org.mockito.plugins.MockMaker": {
+      "bytes": 20,
+      "sha256": "8eca853a5a457f17e0479b71dfbe95f2a13aff9eeff250261ecdc8ca9b847a6a"
+    },
+    "02-产品源代码/data/eval/annotation_quality.json": {
+      "bytes": 479,
+      "sha256": "a27b1e02e0ab43da48df871cec9326a4468c5546c4c246d9d81d8290c8c36060"
+    },
+    "02-产品源代码/data/eval/aspects.jsonl": {
+      "bytes": 88973,
+      "sha256": "e530879ad6505fabc32a503f2775171be19dbb27bc12fa3668e7c8c8e8439f1c"
+    },
+    "02-产品源代码/data/eval/aspects_label.csv": {
+      "bytes": 41286,
+      "sha256": "c7785125d90d2f57e254116bec922d0c4021097420a2539d933d0500fa9b364a"
+    },
+    "02-产品源代码/data/eval/aspects_label_merged.csv": {
+      "bytes": 44267,
+      "sha256": "a8e49a2a49e2e0a7b39939a433e4261f97829819e999a098ba0e8147f5505782"
+    },
+    "02-产品源代码/data/eval/aspects_legend.csv": {
+      "bytes": 3785,
+      "sha256": "5a34997a91bfb7060c0a624f88feea5f26b57d686d127f76d4a95eaf5eeb3639"
+    },
+    "02-产品源代码/data/eval/aspects_pending.jsonl": {
+      "bytes": 55760,
+      "sha256": "031a8f5957e866de3aebf83ee01392f8169b37fad54309562bf913c23c6946ae"
+    },
+    "02-产品源代码/data/eval/llm_labels.jsonl": {
+      "bytes": 315798,
+      "sha256": "21761d7827509b2a46bc1c79e2863ec5209b14ccbd6d327206dc40e99164888d"
+    },
+    "02-产品源代码/data/eval/test_1000.csv": {
+      "bytes": 165307,
+      "sha256": "32ea926c4750992f12b879e444e04bd5816a941392e16913eaa1e5f96ffa13a7"
+    },
+    "02-产品源代码/data/eval/乙盲标_40行.csv": {
+      "bytes": 4885,
+      "sha256": "2ea626202c3bb9ca0cf26cdc5d171f580b2d9870f97e33432e1576202e1aebd8"
+    },
+    "02-产品源代码/data/eval/仲裁表_双标分歧.csv": {
+      "bytes": 6784,
+      "sha256": "e27184569c6abea5b8c25cca68482419cf8cf95af874783daef487819ef01ef1"
+    },
+    "02-产品源代码/data/eval/复核表_甲段空白.csv": {
+      "bytes": 3273,
+      "sha256": "264ba83e08a279c1dddcd7a6720a0541b0a383e4da16be00054bf323d38e67a2"
+    },
+    "02-产品源代码/data/eval/标注1-175.csv": {
+      "bytes": 36357,
+      "sha256": "69246fb77914fafc0e85687252f6820015323fdff5ca34a602666825d2e4788c"
+    },
+    "02-产品源代码/data/eval/标注176-300条(1).xlsx": {
+      "bytes": 42673,
+      "sha256": "173e70e05225ac37589d425e3d27e96ee89f99bfe931d543de0921a97b5a4d3a"
+    },
+    "02-产品源代码/data/eval/标注规范v2.md": {
+      "bytes": 3364,
+      "sha256": "61db96b2203bbeed713a253626ff2f8f12c9e32cf67b935490601f9e0a12c828"
+    },
+    "02-产品源代码/data/eval/标注说明.md": {
+      "bytes": 2562,
+      "sha256": "e944af4bf848b972122cbbecd8ff0ef580933d1ccc105b6a57d6840163e2ec64"
+    },
+    "02-产品源代码/data/eval/甲重标1-175.csv": {
+      "bytes": 29584,
+      "sha256": "d397d3612fbe444ca15da06ca979518e12fcdde003e67ca659b2d391cb5f0007"
+    },
+    "02-产品源代码/data/seed.zip": {
+      "bytes": 12118927,
+      "sha256": "43a3f3947bec093404a42505a6e192dda84b099c58b415c2ca90be188296d5bf"
+    },
+    "02-产品源代码/db/schema.sql": {
+      "bytes": 3267,
+      "sha256": "5a6a41e91ee791bc2781c76f5723e98e6224136922ca6dceac01de5119add125"
+    },
+    "02-产品源代码/docker-compose.yml": {
+      "bytes": 1683,
+      "sha256": "f9ea8689f0ad9cb9936fd9685139b08debf4d7e681e8678791bfb75d13933ffc"
+    },
+    "02-产品源代码/docs/admin.png": {
+      "bytes": 92048,
+      "sha256": "3127b4536ac99c1ad3fb2d1fa0b641efc08ba7fbb19ce33a39cf13a0678d1b89"
+    },
+    "02-产品源代码/docs/alerts.png": {
+      "bytes": 170503,
+      "sha256": "c8cc40f2a0d72a08de86d980c4348c24e53600300017f11c05245914314c9cfe"
+    },
+    "02-产品源代码/docs/bench-mysql-refresh.json": {
+      "bytes": 568,
+      "sha256": "ecd268fb2f1e4a1bc117fb5ac1beab0cbf9383d6ef674a71452989eea6073bee"
+    },
+    "02-产品源代码/docs/bench-mysql.json": {
+      "bytes": 560,
+      "sha256": "46279fe213160705369020b545fcda91e6cd2aeadc667d04632151dd2b92a5a2"
+    },
+    "02-产品源代码/docs/benchmark.json": {
+      "bytes": 1206,
+      "sha256": "f975f2c83fb8bd24b38406bf2b920a903c2b2c8f04079a3355111df1665db44e"
+    },
+    "02-产品源代码/docs/bert_aspect.json": {
+      "bytes": 214,
+      "sha256": "908034373682612518f8a7df2bc148ed9df3a813489bbd6430e500913cb5f2f7"
+    },
+    "02-产品源代码/docs/cross_domain_metrics.json": {
+      "bytes": 960,
+      "sha256": "a0024d61ff13ea49fe7e8f990d5d14a894e3b0931d55d65a3195853651becb32"
+    },
+    "02-产品源代码/docs/dashboard.png": {
+      "bytes": 141638,
+      "sha256": "9dfe5a6ce452b86e7e6ad1b3b6939b8c694373c428d96ba433c88ad9a56aa0f0"
+    },
+    "02-产品源代码/docs/dataset_check.json": {
+      "bytes": 283,
+      "sha256": "896d441c84fdd0c143c169cee8afc0cc7fa6da0ca3159ef25050e2dd0cdbfd75"
+    },
+    "02-产品源代码/docs/integration_results.json": {
+      "bytes": 2314,
+      "sha256": "cfa53c7b7a380586b13a547d7b9f840ec41809286ac83767867d130b7eaecace"
+    },
+    "02-产品源代码/docs/login.png": {
+      "bytes": 71354,
+      "sha256": "ad6724ba5296f3d00667eaa304d21b58bfd48747f7af6995f9dba013e4a3af9b"
+    },
+    "02-产品源代码/docs/metrics.json": {
+      "bytes": 9727,
+      "sha256": "753507deaa36b115f4b3084e0b4e9f685b20e515ac2310f56e57fde41c6b83bf"
+    },
+    "02-产品源代码/docs/mining.png": {
+      "bytes": 106391,
+      "sha256": "70385fcb4c565d9ab45416a4e6be0bd321644d2cc9fb9e2bfc36fd6f25531235"
+    },
+    "02-产品源代码/docs/openapi-algo.json": {
+      "bytes": 3833,
+      "sha256": "0ccca1cf71e405b03eea54cdcb079b2a702b3fe57c5119de5527e0043cb69b6f"
+    },
+    "02-产品源代码/docs/openapi-backend.json": {
+      "bytes": 7456,
+      "sha256": "65b2bfc692ebd711ab69ca1572c88a7ea66f30c93e25a51c5a1928e174b0afce"
+    },
+    "02-产品源代码/docs/products.png": {
+      "bytes": 151865,
+      "sha256": "320e6a7d143d6a40da5caded7e062617b5f6cc0793bc5665210a98b9a06771ff"
+    },
+    "02-产品源代码/docs/profile.png": {
+      "bytes": 263268,
+      "sha256": "648b45eecc27e587e16183dfa1eef0b9416cb33f6bac81273301c6bfd988653a"
+    },
+    "02-产品源代码/docs/scenario_check.json": {
+      "bytes": 3371,
+      "sha256": "1dbebb0f6d5d63b3fa572e42cb9c19f8ee385892b9009f207aed90011563a9aa"
+    },
+    "02-产品源代码/docs/source/IMPLEMENTATION.md": {
+      "bytes": 35929,
+      "sha256": "c4244ff16dc6c878a02caf3ae5880153293b86a19e1b06dc9e784e8003088d6c"
+    },
+    "02-产品源代码/docs/training_metrics.json": {
+      "bytes": 979,
+      "sha256": "841effb8a307545b33ecc5285592efef396ca7997dd7bbd127e61e13babe191a"
+    },
+    "02-产品源代码/docs/分工与答辩要点.md": {
+      "bytes": 23587,
+      "sha256": "bfba30a9ff68ebd9fe471e70687fc0eef98488f201cbfc12090da5af09a5e042"
+    },
+    "02-产品源代码/docs/展示流程.md": {
+      "bytes": 13634,
+      "sha256": "753e81f16867bf710f743d96487c6deed9fa864eebebb1cbf643c5044cc07e2c"
+    },
+    "02-产品源代码/docs/测试报告.md": {
+      "bytes": 26175,
+      "sha256": "9d3ae6604406f635c508858a41202d5c780c98cd7601a90fa86cb800466f8093"
+    },
+    "02-产品源代码/docs/答辩PPT-37页.pdf": {
+      "bytes": 1252925,
+      "sha256": "f850bfb39b814ba396beefa1402c0dd1de1e9023188a4d96cb6ec680d3d5f31f"
+    },
+    "02-产品源代码/docs/答辩PPT-37页.pptx": {
+      "bytes": 1459600,
+      "sha256": "137b25ae00c7c45bba7a9083f6f98ea9fd633efdeb9c63e3a7309fad0e3cf7dc"
+    },
+    "02-产品源代码/docs/组员启动说明.md": {
+      "bytes": 4190,
+      "sha256": "82ed2877df594be5c7dd44f03cea48033b6cf9c3d80a18ff9e180c4a071202a3"
+    },
+    "02-产品源代码/docs/设计与开发指南.md": {
+      "bytes": 6083,
+      "sha256": "a7d6574c0ef8538642528579f6d689f2b3a26605662def89fe446ca9ed432a78"
+    },
+    "02-产品源代码/docs/需求冲突与验收映射.md": {
+      "bytes": 4249,
+      "sha256": "33b5a7213fcfa2eb35d80ffaa482f440f92a17290dacad5fb0ab267ff02a1d97"
+    },
+    "02-产品源代码/make.ps1": {
+      "bytes": 1137,
+      "sha256": "eb3db4c5e474e00e4926566c8d8a91ecb696d1898ee64410dcbd3992233aead3"
+    },
+    "02-产品源代码/Makefile": {
+      "bytes": 172,
+      "sha256": "31a118575840c53c8f95bfcf0d29485c27f2b76f1dd9d8318c132eaf6986c619"
+    },
+    "02-产品源代码/projects/defense_20261128/build_slides.py": {
+      "bytes": 64409,
+      "sha256": "10a7fe854b04cc8c3518a930aea4f4572f708d07aad607cc8a988c4bc6798607"
+    },
+    "02-产品源代码/projects/defense_20261128/check_layout.py": {
+      "bytes": 3434,
+      "sha256": "dd26c7152d1c3329729298f92fe9844faa4e75fc72c3893641c97c305677af64"
+    },
+    "02-产品源代码/projects/defense_20261128/design_spec.md": {
+      "bytes": 30429,
+      "sha256": "39611d1c4bc9fcc46d592fabd468592d8312f1fa844706bc76040c77e15b43ce"
+    },
+    "02-产品源代码/projects/defense_20261128/exports/defense_20261210_190608.pptx": {
+      "bytes": 1459600,
+      "sha256": "137b25ae00c7c45bba7a9083f6f98ea9fd633efdeb9c63e3a7309fad0e3cf7dc"
+    },
+    "02-产品源代码/projects/defense_20261128/images/_a_try.png": {
+      "bytes": 415064,
+      "sha256": "aaea32bf609fafea0628eed6eaf976a0280a85e1ca8bda48068b4c7646aa2eb2"
+    },
+    "02-产品源代码/projects/defense_20261128/images/_p_alerts.png": {
+      "bytes": 470890,
+      "sha256": "714ecca761a519643027e01ec2b3d722ebd0b9ee8cf1dbd6387179ea5e164f9e"
+    },
+    "02-产品源代码/projects/defense_20261128/images/_p_dashboard.png": {
+      "bytes": 373568,
+      "sha256": "be5db95ff43048d7b77152a39de247e5d7e912920c1965d934c9d32df9f98da0"
+    },
+    "02-产品源代码/projects/defense_20261128/images/_p_profile.png": {
+      "bytes": 703030,
+      "sha256": "f1a24f96cca28d6f8174953d52663dbff35fb5dd550866af0faaffe27cd10c2f"
+    },
+    "02-产品源代码/projects/defense_20261128/images/_p_try.png": {
+      "bytes": 322399,
+      "sha256": "6431a5542379cb08d20173d9beef188f5e110117999b39ce72e022d44331dd0d"
+    },
+    "02-产品源代码/projects/defense_20261128/images/_raw_alerts.png": {
+      "bytes": 621075,
+      "sha256": "0b7f008bc95e346a40c67442151884b53e6f657636dbb90188e604467c2e2254"
+    },
+    "02-产品源代码/projects/defense_20261128/images/_raw_dashboard.png": {
+      "bytes": 465600,
+      "sha256": "5c0329ce41e6269af6abb93094bea67570ce31fde7fb28c4ad563f0168f61994"
+    },
+    "02-产品源代码/projects/defense_20261128/images/_raw_profile.png": {
+      "bytes": 918248,
+      "sha256": "6d308f4386e9d60d70e71108c6d7e7886d194cbf7b3219fbf7aadf3764e86df5"
+    },
+    "02-产品源代码/projects/defense_20261128/images/_v__a_try.png": {
+      "bytes": 105505,
+      "sha256": "2c9e2552e8e57dbe6dc273a8fd459cd8674a9bd21a9b8fbdc0bad24a0ccf954b"
+    },
+    "02-产品源代码/projects/defense_20261128/images/_v__p_try.png": {
+      "bytes": 66112,
+      "sha256": "8c578db2fb47955c06afe6dbbf9aa2ee4fb0d2e6f20f07f27a031730c3bd239b"
+    },
+    "02-产品源代码/projects/defense_20261128/images/_v_alerts.png": {
+      "bytes": 103362,
+      "sha256": "fbae69f3436b12d900e6a2fb3959ca0800dc097bf69dc867c183b78fdfe3492d"
+    },
+    "02-产品源代码/projects/defense_20261128/images/_v_dashboard-live-crop.png": {
+      "bytes": 74876,
+      "sha256": "45abb782469c2a17d23a65d84ff9f1504b67defae60eec520f674e03675d083b"
+    },
+    "02-产品源代码/projects/defense_20261128/images/alerts-crop.png": {
+      "bytes": 319878,
+      "sha256": "053577bbd3e480b30625d7576e902137e93e2007b718bf785fc83c27482b6805"
+    },
+    "02-产品源代码/projects/defense_20261128/images/dashboard-live-crop.png": {
+      "bytes": 242042,
+      "sha256": "4ea56ef13ef0bf44cc401ca0f4baf834ad99cf818a7e785d4b7ae4e4a3f9ff01"
+    },
+    "02-产品源代码/projects/defense_20261128/images/dashboard-live.png": {
+      "bytes": 461370,
+      "sha256": "cf66c2787f8fcc60e934b47d72973791e4563f11b14f7071c9daf0c86793995f"
+    },
+    "02-产品源代码/projects/defense_20261128/images/mining-crop.png": {
+      "bytes": 71300,
+      "sha256": "a476c06f979415d19f45ed168942ff5f35fbb2dab7515debb6afffe8cfea0ea8"
+    },
+    "02-产品源代码/projects/defense_20261128/images/profile-crop.png": {
+      "bytes": 322399,
+      "sha256": "6431a5542379cb08d20173d9beef188f5e110117999b39ce72e022d44331dd0d"
+    },
+    "02-产品源代码/projects/defense_20261128/README.md": {
+      "bytes": 1378,
+      "sha256": "b9520342f451e4b7fff9ec20a3c62548cfaa14e0665e58e046f18402c960a135"
+    },
+    "02-产品源代码/projects/defense_20261128/sources/测试报告.md": {
+      "bytes": 19793,
+      "sha256": "a858bb8e8877ba7e2b9bfde4fa176a541ea9523c454479de9e602db385a6b745"
+    },
+    "02-产品源代码/projects/defense_20261128/sources/设计与开发指南.md": {
+      "bytes": 6083,
+      "sha256": "a7d6574c0ef8538642528579f6d689f2b3a26605662def89fe446ca9ed432a78"
+    },
+    "02-产品源代码/projects/defense_20261128/sources/需求冲突与验收映射.md": {
+      "bytes": 4249,
+      "sha256": "33b5a7213fcfa2eb35d80ffaa482f440f92a17290dacad5fb0ab267ff02a1d97"
+    },
+    "02-产品源代码/projects/defense_20261128/spec_lock.md": {
+      "bytes": 2830,
+      "sha256": "4914ed589be0cfed3f1277cd714d2caa2869721b446d301929db515d496e093d"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/01_cover.svg": {
+      "bytes": 2594,
+      "sha256": "11420ed70e2b06b7916542baae78ebcdaa908e30d8f7485b5b7ca3342d688203"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/02_toc.svg": {
+      "bytes": 6172,
+      "sha256": "f1f008488181190d01005843dab7232f21aa2455d9d38d8419c52b9b596fc8ed"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/03_three_problems.svg": {
+      "bytes": 3501,
+      "sha256": "6762114768ed65e13a04aebf4dc8dffcdd6f578d6139038e8d7ba56e0fbca29e"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/04_bi_gap.svg": {
+      "bytes": 4492,
+      "sha256": "1fd56ec012f19c5ae6dfe08a960e407895992749ed48403a7603e8d57bf751d9"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/05_pipeline.svg": {
+      "bytes": 5772,
+      "sha256": "e5711014fb8124b5a08ef6305b20c4f1cbb0831861a6b0614b30fc4f247ea400"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/06_scope.svg": {
+      "bytes": 5668,
+      "sha256": "e796b1090c4dfed2363e8648a74c9c830e078407284d12907ac9a4dec43fd8be"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/07_sources.svg": {
+      "bytes": 3679,
+      "sha256": "eac872ae647d3fb2ee104da5782bf5f9141996ab16faa294769859dd3a3f582e"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/08_modules.svg": {
+      "bytes": 5801,
+      "sha256": "da36886924af14b59855f5f51f8d3de668330a1f8dc6fe4868d33732a870ebeb"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/09_roles.svg": {
+      "bytes": 4626,
+      "sha256": "8a5154b1e6f2d4d5b31288cf70b0570aae7356bf049f4916277e7026046bd4ec"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/10_architecture.svg": {
+      "bytes": 5900,
+      "sha256": "e30a56305ddec4414aa25acaea3314c24e9c78d8e9f75e3af90e28156168c067"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/11_dataflow.svg": {
+      "bytes": 4750,
+      "sha256": "27ad1f99add0d3b1bc11bd67741d638743bfac3b69cd13eb08945494b0bd4f63"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/12_data_model.svg": {
+      "bytes": 5140,
+      "sha256": "6d578bb4aa0299de97478799a1377efd8fd6ba97e388140b8e3819e1add710cb"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/13_nfr.svg": {
+      "bytes": 8521,
+      "sha256": "c8c1bf071c5aea93f0ebd1f430dfc7680c2f954133689307531ea6a7cb9e05bc"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/14_datasets.svg": {
+      "bytes": 5758,
+      "sha256": "cd5cda3215df22db734eb671074dadf3dec87938d0b085c9d61f7cb148064704"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/15_fields.svg": {
+      "bytes": 6485,
+      "sha256": "5a4590cd4dd78e34fde66d2c6b67ec07b66b8aaf4d228ee78102dc02dc15076f"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/16_timeline.svg": {
+      "bytes": 3375,
+      "sha256": "bc8320002c366177edbb6436d67dd31cbb6b339fd027353b0191bf2132e725db"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/17_two_models.svg": {
+      "bytes": 6240,
+      "sha256": "c664e385e4178cf26d09bb315a5c77781f66d991c93665767f43e013135398a0"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/18_formula.svg": {
+      "bytes": 4098,
+      "sha256": "9257da7fe23ab669d8b9018ed2b4b968568af67f19c6630277690b13a84818b9"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/19_turning_point.svg": {
+      "bytes": 7476,
+      "sha256": "5bb6cdd716925e3b18e30db33b2652d8437d0d983659cfc1bbe98640cca85e81"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/20_ceiling.svg": {
+      "bytes": 3523,
+      "sha256": "9f7f7924048d265ff8014f183f53f1fbb74b5000ee0866545d845f3f4c925d39"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/21_models.svg": {
+      "bytes": 4838,
+      "sha256": "ed10d71580bddb811f4f77a7b3558d070d7cbf8782fd83c27c3590b8ae2aa7fb"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/22_sentiment.svg": {
+      "bytes": 3749,
+      "sha256": "e6ec808f9b1de2c97bb500a6d7ece316a85c94fa7bfafad668e98fd33766bcce"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/23_alerts.svg": {
+      "bytes": 6899,
+      "sha256": "a80fd20b6a48e0c50f0f5a97c492290fba8c3fd81c079d5ddbafcd5e49de02de"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/24_disposal.svg": {
+      "bytes": 4214,
+      "sha256": "16d4b09da93c714d9d555bc73258608dacc02251b1f3aa6c8a5c6cd5189d02ec"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/25_performance.svg": {
+      "bytes": 4366,
+      "sha256": "aa48f0b603731b4e26df9f6f11b7f75899bfeca2813fec8ccd3c2ba44b05ce85"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/26_ui_mining.svg": {
+      "bytes": 3769,
+      "sha256": "3e0daa583fc7313fab7023e744cfa1defdacf092015a3f6058bd31cef5cc24b9"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/27_ui_profile.svg": {
+      "bytes": 3552,
+      "sha256": "f8ef511db49ad0a51f3baf9efee97cb6d1c77b2fcf50b2cabe8931ddc0bbc13f"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/28_ui_alerts.svg": {
+      "bytes": 3677,
+      "sha256": "945ac3a7d53d10cbb199ce693f02a0b3c8077bca0c24f98e59c6ebd12ec1dc69"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/29_ui_dashboard.svg": {
+      "bytes": 3744,
+      "sha256": "4ecce9b9e732f234630c2ad73b0bb513e412e345624459a66738ba412fac53c9"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/30_acceptance.svg": {
+      "bytes": 9550,
+      "sha256": "fd96a67c233c80ea16bb9b0d1528b047b0fdfdf5da038be677532cc71bcdf5ab"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/31_annotation.svg": {
+      "bytes": 3993,
+      "sha256": "aae942a119eaef026b980f8181f34147f0bb10a0ef435ebcb11708a0a02b8014"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/32_errors.svg": {
+      "bytes": 4181,
+      "sha256": "cc386fddafa907e9cc0fd88603ab47333c02b4529c55b388468596d065b125d8"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/33_scenarios.svg": {
+      "bytes": 6651,
+      "sha256": "c300c9ce276e93041827960346bd982eadd656414bba50b3a25b131adc4c637d"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/34_containers.svg": {
+      "bytes": 4574,
+      "sha256": "81fed9ec8216bff83b0e2c901a91148b5a0033f908f9b39e6012c0eb575208e3"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/35_reproducible.svg": {
+      "bytes": 4767,
+      "sha256": "ba637ddacb5b6f81efa91483aefe7a4bf0feb109da58abdde7cee5cc657b7978"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/36_deliverables.svg": {
+      "bytes": 4081,
+      "sha256": "e1de3bb6a76aa138236d0a82c7abe5b356ae8c44a8bf7d1dbb889573e945258b"
+    },
+    "02-产品源代码/projects/defense_20261128/svg_output/37_closing.svg": {
+      "bytes": 3868,
+      "sha256": "aae0ab5630a5cfaf44a15f59b4c56f55b9a6f73a4fdd758b5fb138be329b20a4"
+    },
+    "02-产品源代码/projects/defense_20261128/tools/shoot_dashboard.py": {
+      "bytes": 2751,
+      "sha256": "6be7d5430cad628d6cdf7f095acd6934965f3a90d73bd9d88749ffb59f7686d4"
+    },
+    "02-产品源代码/projects/defense_20261128/tools/shoot_screens.py": {
+      "bytes": 2376,
+      "sha256": "394bd460019adcccdfc9eafb0f709944cbe29401228a341d9e34049c606c3c7f"
+    },
+    "02-产品源代码/README.md": {
+      "bytes": 8098,
+      "sha256": "7035eaf7933e540afe58fa5d5eb6a89f781d334688008bdcbdb48f7dd9438a9d"
+    },
+    "02-产品源代码/requirements-dev.txt": {
+      "bytes": 89,
+      "sha256": "28d9bc18b5584f089502984805a8309a427834ab9548d5174daf4275c67e720e"
+    },
+    "02-产品源代码/scripts/_add_note.py": {
+      "bytes": 790,
+      "sha256": "f5f9c863499ad3a441016e0f9e299d2404b350453faf96fc0d412df6427ee873"
+    },
+    "02-产品源代码/scripts/_add_scope_note.py": {
+      "bytes": 1052,
+      "sha256": "d1ee08741672eb3ae5fdc9347f6c7f7bc4ce773f2491f0a94cf942bd95562e1e"
+    },
+    "02-产品源代码/scripts/_ceiling.py": {
+      "bytes": 1907,
+      "sha256": "789f8778e32bec65bb0b6278e48bd63bf91b613d32354e01d2a9dbd484753f15"
+    },
+    "02-产品源代码/scripts/_ceiling_detail.py": {
+      "bytes": 2392,
+      "sha256": "63e9af85ec2a5d2fe797dd5ff2e05335bfd82d13a761a36cb5c8d57ef6c799a9"
+    },
+    "02-产品源代码/scripts/_check_fake.py": {
+      "bytes": 1324,
+      "sha256": "83633a5a989d74d0560348d18ee551bd5e976c0fd6ed39adc08d4697f13c40df"
+    },
+    "02-产品源代码/scripts/_diag_dims.py": {
+      "bytes": 1781,
+      "sha256": "4a3c696823c3f864f4acb58021b711d465fd63e0115dac849dc1270d6cf4d747"
+    },
+    "02-产品源代码/scripts/_dict_show.py": {
+      "bytes": 617,
+      "sha256": "70ae4cb3c379c9d89a6ceeddb154e62c5742091fde09b4dc2274e9bd0ac2e505"
+    },
+    "02-产品源代码/scripts/_dict_stats.py": {
+      "bytes": 1255,
+      "sha256": "ec8dde4b98b75552856669e181fc10af88bc3dc5a30b3a4e938fd489bd720be8"
+    },
+    "02-产品源代码/scripts/_eval_dim.py": {
+      "bytes": 2097,
+      "sha256": "2c669224ef9484b604f57ce8c48188e3c5a939fb5365dbbf8f2ef1abd2cb3aed"
+    },
+    "02-产品源代码/scripts/_eval_split.py": {
+      "bytes": 1527,
+      "sha256": "4de61c0f74c334cdca922371efa96583c29b803b4a3600c8929e14274608c0c8"
+    },
+    "02-产品源代码/scripts/_eval_variant.py": {
+      "bytes": 2616,
+      "sha256": "156bfd5eb36f09feba5e80f3155b0b8ca10e19b87b31aed4764eee790ef89985"
+    },
+    "02-产品源代码/scripts/_exp_qi.py": {
+      "bytes": 2936,
+      "sha256": "9da62f83608d54444d1d27f60b4174ff0459c6196cb173f2c71ac4464fff77f9"
+    },
+    "02-产品源代码/scripts/_exp_renorm.py": {
+      "bytes": 2873,
+      "sha256": "fd71d0c5a644520e5f13cb2429508e13e4c7658b1230b8af2844b5e43aa85f5f"
+    },
+    "02-产品源代码/scripts/_exp_strength.py": {
+      "bytes": 2535,
+      "sha256": "6695e59e62c84115352666c70409595d65b12e22bd615e4ca110dafe22bf5483"
+    },
+    "02-产品源代码/scripts/_exp_thr.py": {
+      "bytes": 2530,
+      "sha256": "084aad180168efe49e49fdbd55b6dc1d6c22ffcd8ce85b4b59869d3237e2598c"
+    },
+    "02-产品源代码/scripts/_fix_aspect_ratio.py": {
+      "bytes": 1762,
+      "sha256": "7bd5a0fa42f782245f73960e8fcf4b4eabac246999a582be4556b113588b984c"
+    },
+    "02-产品源代码/scripts/_fix_docs_349.py": {
+      "bytes": 4120,
+      "sha256": "7a262fb41040d03254a827cbaf57462098891d36b7966256e7df239b24497938"
+    },
+    "02-产品源代码/scripts/_fix_flow_349.py": {
+      "bytes": 1217,
+      "sha256": "3b06d955d8be1e70a3d4057c5fa87a07e3088c0cd5e758072c9c22c8f25fa413"
+    },
+    "02-产品源代码/scripts/_fp_examples.py": {
+      "bytes": 1513,
+      "sha256": "8bd6edcc8a1bcc003d12654406e40037000db8008c9f9329cc46a6580d19ceb8"
+    },
+    "02-产品源代码/scripts/_inspect_labels.py": {
+      "bytes": 2048,
+      "sha256": "02124744fa842f621fec43251943f56c489a6ee42ebe5bce57732a3105d7f3e8"
+    },
+    "02-产品源代码/scripts/_label_audit.py": {
+      "bytes": 5464,
+      "sha256": "014d88a127f038494be58bcb14dc6340a0500526070dfdb6065e1712fbbe4e98"
+    },
+    "02-产品源代码/scripts/_probe_labels.py": {
+      "bytes": 1654,
+      "sha256": "4ab2f4a68091b1e1475847e64a6d8f3007bfe3c58925d88a9256d3d33594c9ae"
+    },
+    "02-产品源代码/scripts/_probe_latest.sql": {
+      "bytes": 738,
+      "sha256": "8b96d129457c517c99fdfc71ba48c42bc7ea08b2fa469a8c0547a2fdfaddbc71"
+    },
+    "02-产品源代码/scripts/_probe_latest2.sql": {
+      "bytes": 445,
+      "sha256": "7dd63af965d36c9568b8075b943216178d2591ce54ab7fc2a6bfa63932c44ff2"
+    },
+    "02-产品源代码/scripts/_recheck_cm.py": {
+      "bytes": 1443,
+      "sha256": "5ff364d0c7f4e34d0a1268248bead87a538d91810f28009c333ffcdf8344ef0f"
+    },
+    "02-产品源代码/scripts/_recount_aspect.py": {
+      "bytes": 879,
+      "sha256": "55eb567c047648290f4dc6d8b81c8fe8ca08d31765509959df1523546ef15b0f"
+    },
+    "02-产品源代码/scripts/_rule_hits.py": {
+      "bytes": 1127,
+      "sha256": "492032c1553cc2ac07ebcfaa0a6e7707328676372646cafa9f387d58b6b922e6"
+    },
+    "02-产品源代码/scripts/bench_api.ps1": {
+      "bytes": 2483,
+      "sha256": "ae42424b7962816529c09bf7a6b57affa61da7a3c5d9013c588fc4ca7b70c1cb"
+    },
+    "02-产品源代码/scripts/bench_qi.py": {
+      "bytes": 648,
+      "sha256": "fd4c044c2a7bbca18712333cb559ec817cfcd15a59f7b5aaf32c1f165c19d0b1"
+    },
+    "02-产品源代码/scripts/build_category_dims.py": {
+      "bytes": 1001,
+      "sha256": "d2d3a2ff63fdf36138b1ceb22053dbd7d36626c7f6ca5a5d962240ba10d7cb92"
+    },
+    "02-产品源代码/scripts/build_dataset.py": {
+      "bytes": 6311,
+      "sha256": "efb41b2cffdebacec99a2059570f35659ead6a6c2c9c37c642ab914a3667aa87"
+    },
+    "02-产品源代码/scripts/category_dim_avg.sql": {
+      "bytes": 289,
+      "sha256": "d66e9074f8941e1348bdf25249c9e10078cdb2d5176571ffd800139818a8888b"
+    },
+    "02-产品源代码/scripts/check_dataset.py": {
+      "bytes": 1136,
+      "sha256": "48d0bdb6441e8a91fb58a8777e7c69501a03ecc6423758d2b79003f641e1f76a"
+    },
+    "02-产品源代码/scripts/check_docs.py": {
+      "bytes": 8890,
+      "sha256": "601ffe2954c4e6036427e7db1cb376fe8e2d083c8448184b60c642191c5ccebd"
+    },
+    "02-产品源代码/scripts/evaluate.py": {
+      "bytes": 10367,
+      "sha256": "e24c6f785279e36e4ded02b04587aad2695f79d9335fbc32ba36c0ade22d3b9b"
+    },
+    "02-产品源代码/scripts/import_csv.py": {
+      "bytes": 721,
+      "sha256": "df4419aeb5513114281e6b3803e57a01e97ac87863398f609a6c5cd0701d5c71"
+    },
+    "02-产品源代码/scripts/import_labels.py": {
+      "bytes": 4630,
+      "sha256": "37529f565c30d8e00866c7a760135d381e374cfb5eb943d0b510d0437814760e"
+    },
+    "02-产品源代码/scripts/llm_label.py": {
+      "bytes": 5007,
+      "sha256": "bf89821de01974761517c1ce3af9676cda59b54d7efd940c970291d78ef78f27"
+    },
+    "02-产品源代码/scripts/make_adjudication.py": {
+      "bytes": 3919,
+      "sha256": "7d5b2f9576ee6b9840af2af6df12729fcddca51410d750bf07b70c89e5f73935"
+    },
+    "02-产品源代码/scripts/make_annotation_set.py": {
+      "bytes": 601,
+      "sha256": "ab6c9b758d500b57edfe180f99c291beacf4ee98c8e0f2930196496eb5720887"
+    },
+    "02-产品源代码/scripts/make_calibration.py": {
+      "bytes": 5590,
+      "sha256": "318d231cc21894b4c7bcc8b071c3f1d5efd0fd4522fb4253182d871873c5857e"
+    },
+    "02-产品源代码/scripts/make_label_sheet.py": {
+      "bytes": 4159,
+      "sha256": "545d63bb749fdc8a04bfea008ab6a88e6587dab9ebc56d2f36af067c9ff3de10"
+    },
+    "02-产品源代码/scripts/merge_labels.py": {
+      "bytes": 6942,
+      "sha256": "817d3d0fa77f0b255dc9489c52cb6d23e4d1d884eea6aaf81fd1366df8650e33"
+    },
+    "02-产品源代码/scripts/precompute.py": {
+      "bytes": 4565,
+      "sha256": "5101997d5f8e4534c6d23a9820d68cc0508e1e6c400feed50b39b21c3130ec13"
+    },
+    "02-产品源代码/scripts/prepare_seed.py": {
+      "bytes": 2288,
+      "sha256": "3e1ce930ea1d9326ceea4eec87b054cfc914d2b8f0f59fd8103aec6c6cfb7fcb"
+    },
+    "02-产品源代码/scripts/scenario_check.py": {
+      "bytes": 4373,
+      "sha256": "fa4b6463b1134f281c4150448e05c27b61e8fa11d1acef41c3828e4db1996d85"
+    },
+    "02-产品源代码/scripts/serve-web.cjs": {
+      "bytes": 1506,
+      "sha256": "d165cf10ddf03c8cf8b365d11cc2d7060fc3f599b457902211bb31ac2b04a269"
+    },
+    "02-产品源代码/scripts/smoke_test.py": {
+      "bytes": 7547,
+      "sha256": "ac176f40845c77a13379ef5e5040988d266cc7355514bd09e1fc80c563494c42"
+    },
+    "02-产品源代码/scripts/train.py": {
+      "bytes": 2182,
+      "sha256": "58deb68b8d3c1ebd349ec35ca399a69f2b54891d77640062aba4ad91233caccf"
+    },
+    "02-产品源代码/scripts/train_aspect.py": {
+      "bytes": 4939,
+      "sha256": "c89fa98f8a935800ca79287829d52c10ce820724406e6c721a5c6e4e1217d218"
+    },
+    "02-产品源代码/scripts/train_aspect_bert.py": {
+      "bytes": 5795,
+      "sha256": "b5236e732e58ca5942522103e67cc70a607464114d6343090e97f3544ee3c49d"
+    },
+    "02-产品源代码/scripts/train_aspect_llm.py": {
+      "bytes": 4341,
+      "sha256": "de0dce592aab2c997711514ec5db15b417326cd80c4433a9b761f818be815bcb"
+    },
+    "02-产品源代码/scripts/train_aspect_pseudo.py": {
+      "bytes": 4100,
+      "sha256": "8f80bef17d3c1a330546a71f0284b31abb9d773efef883b3ea2b344b6705f4d8"
+    },
+    "02-产品源代码/SHA256SUMS.json": {
+      "bytes": 10792,
+      "sha256": "e96d210c2d44d6784956b9c0cb650e1ae4d9443ba66abae239db945aaf1a2618"
+    },
+    "02-产品源代码/srs/figures/figs_v2.py": {
+      "bytes": 19948,
+      "sha256": "e5b9576f7e952cfd7452ac4febf423bb959bc9daa670d8a52d75598252b7e64d"
+    },
+    "02-产品源代码/srs/figures/srs_figures.py": {
+      "bytes": 26350,
+      "sha256": "df526aedfaba99d921ec4fa6db0de4e2acffb2961ebe20e54d6eaf97b9053603"
+    },
+    "02-产品源代码/srs/figures/tpl_logo.png": {
+      "bytes": 339378,
+      "sha256": "903fe9e6d39736fd9dc4ad6b0af92430290dc9b269c5ce17d7f6f91892d40a64"
+    },
+    "02-产品源代码/srs/figures/trim_figs.py": {
+      "bytes": 907,
+      "sha256": "520920d28dfacb629afb07d42b1b30be7768562a29110d18ede6b401d9534b84"
+    },
+    "02-产品源代码/srs/figures/v2_arch.png": {
+      "bytes": 165589,
+      "sha256": "3465aeb0049bdb7a0bef7910b9e91173479167acdf4977a52d9c7efa2af6e223"
+    },
+    "02-产品源代码/srs/figures/v2_dashboard.png": {
+      "bytes": 219497,
+      "sha256": "cc96cb04ab0f32b82e7daeeaa6cd5292e400585749f985e65a49f77481b37c60"
+    },
+    "02-产品源代码/srs/figures/v2_dfd.png": {
+      "bytes": 80333,
+      "sha256": "1c9a40f0f53b9c3085d4f20241b1a50a209bf344f52b4f7104dee4224aebaf79"
+    },
+    "02-产品源代码/srs/figures/v2_er.png": {
+      "bytes": 141608,
+      "sha256": "e2e598a6dff79f81f43e289faf17ca7da7a673836db111d5f9a4f154e11b623b"
+    },
+    "02-产品源代码/srs/figures/v2_flow.png": {
+      "bytes": 103542,
+      "sha256": "abc557691f27f132c41a139f2e649e4839bbd9c3d62af458512f286b54fa2346"
+    },
+    "02-产品源代码/srs/figures/v2_func.png": {
+      "bytes": 80808,
+      "sha256": "a94cf6e99a7e95f08f4a629f0b7fb58179c13ac04e4a91650227bfa65e250eba"
+    },
+    "02-产品源代码/srs/figures/v2_gantt.png": {
+      "bytes": 99264,
+      "sha256": "775c7ce72783bec0c165b3aaf94af6fe26908cd90e7da490b13595a6e06f1b30"
+    },
+    "02-产品源代码/srs/figures/v2_product.png": {
+      "bytes": 253698,
+      "sha256": "9b3111323ec6b2b630dfb867bda98d8446e5647d35087cb64ea5fb7d52605cd5"
+    },
+    "02-产品源代码/srs/figures/v2_usecase.png": {
+      "bytes": 180944,
+      "sha256": "b70b82729067651be749ca7c079ffc5fa0bd11ade28ae596827fb62d6cba11f2"
+    },
+    "02-产品源代码/srs/figures/v3_dashboard.png": {
+      "bytes": 215946,
+      "sha256": "b71845ceb0c5fa6390744f3e27e570a2e34935625d7cbe8757b43e4f2a771c1e"
+    },
+    "02-产品源代码/srs/figures/v3_profile.png": {
+      "bytes": 304313,
+      "sha256": "5bbac8ea2940796b4003f88b94d65ea2d9dd812aebea07ae75fb6054f9600244"
+    },
+    "02-产品源代码/srs/README.md": {
+      "bytes": 8398,
+      "sha256": "b72064e2ca76912b49481839ac0da62929f13a4ded4732319204a802224dcf5d"
+    },
+    "02-产品源代码/srs/source/build_srs.py": {
+      "bytes": 21408,
+      "sha256": "2626968f9eb4741a3918273c627fc9d4b226751cc17d648c8790d1ff992aa5cb"
+    },
+    "02-产品源代码/srs/source/build_srs_v2.py": {
+      "bytes": 1681,
+      "sha256": "9d5c85abcbfda0f39009368a4ae0470438d6d4632bb0b28613920c9003210572"
+    },
+    "02-产品源代码/srs/source/build_srs_v3.py": {
+      "bytes": 12168,
+      "sha256": "4d1bc1f03c2d079465a16c8ce8b6128429f80d68553c84ecb10bc1580e2568e8"
+    },
+    "02-产品源代码/srs/source/content_v2_1.py": {
+      "bytes": 18450,
+      "sha256": "38a12d18d2039fc66db8d81dac956f478d0d9850449261040ee05cf3e0dcdab7"
+    },
+    "02-产品源代码/srs/source/content_v2_2.py": {
+      "bytes": 27768,
+      "sha256": "a6a5198bc4686747b6c80c45570f672bb97de276e7d86344ddc1e21d231dfe7b"
+    },
+    "02-产品源代码/srs/source/content_v2_3.py": {
+      "bytes": 30221,
+      "sha256": "e69353a3d8b0431202700ed84880c1914a8ab0e6c7b317cfbcc62d9c419ae4cf"
+    },
+    "02-产品源代码/srs/tools/pages/p01.png": {
+      "bytes": 96531,
+      "sha256": "3880a5f04b2e84051f0719084e526062a2fa57844bcb94136d841fd3b53157f2"
+    },
+    "02-产品源代码/srs/tools/pages/p02.png": {
+      "bytes": 185361,
+      "sha256": "17a484ecb8c186891b092ad94737d19fe0ca6e348eb852ea453f6a26ab9574f2"
+    },
+    "02-产品源代码/srs/tools/pages/p03.png": {
+      "bytes": 29834,
+      "sha256": "ff53b732f645c36b5d5360d35b7a5abb19079e469ffe7b854db09975969c5cfd"
+    },
+    "02-产品源代码/srs/tools/pages/p04.png": {
+      "bytes": 115786,
+      "sha256": "92518391dc189c568a655387c234b54b2a14b2563b09bb2d1e04022f3bc757c7"
+    },
+    "02-产品源代码/srs/tools/pages/p05.png": {
+      "bytes": 112978,
+      "sha256": "eeac6bf9b259945771372eb3f3323a5a00d85d91dd795b138a31ad911a230767"
+    },
+    "02-产品源代码/srs/tools/pages/p06.png": {
+      "bytes": 247007,
+      "sha256": "1a61c46ac116b13aa9671dbec56f3faad6757c2d3ef4b4b89d752a13b7caa354"
+    },
+    "02-产品源代码/srs/tools/pages/p07.png": {
+      "bytes": 177635,
+      "sha256": "3040e6a6358944243462245792bb1f15a56ece22e82ab56e878c502c5a04d91a"
+    },
+    "02-产品源代码/srs/tools/pages/p08.png": {
+      "bytes": 221156,
+      "sha256": "35530cf45f05edce2a18355648889a5846e77bc81564b05690cde72a08688635"
+    },
+    "02-产品源代码/srs/tools/pages/p13.png": {
+      "bytes": 252187,
+      "sha256": "9a70ac8056394dd64ae2f74eb11ed461b53ecf4222005060a6ac4e49549f2279"
+    },
+    "02-产品源代码/srs/tools/pages/p17.png": {
+      "bytes": 233323,
+      "sha256": "de5de264d73f77ce53c1645aa60a109fb24b751ed07679fdef10164eeddf6ed1"
+    },
+    "02-产品源代码/srs/tools/pages/p20.png": {
+      "bytes": 193810,
+      "sha256": "0341b93b59284fa382236a7d5fc7af967fe8475a3b8a5c7446402b6dce2fafeb"
+    },
+    "02-产品源代码/srs/tools/pages/p30.png": {
+      "bytes": 159520,
+      "sha256": "bbe828dbc2bd10790ef0cb9c1cccf7341a939771e5cf33f2563a9cf609f31e06"
+    },
+    "02-产品源代码/srs/tools/pages/p31.png": {
+      "bytes": 181628,
+      "sha256": "d74ba259759a37b415e76aed8c5129292e6258c6416bf8ef9b773bc32f4f5319"
+    },
+    "02-产品源代码/srs/tools/pages/p32.png": {
+      "bytes": 178346,
+      "sha256": "92985fc49df2fa3ad6edeae167ea37830401ea33def011450670b0f828978644"
+    },
+    "02-产品源代码/srs/tools/pages/p33.png": {
+      "bytes": 207423,
+      "sha256": "5da3d53cdf6a4e5effd3639492da5d870da5fa228da41065a39b4de497d9569f"
+    },
+    "02-产品源代码/srs/tools/pages/p34.png": {
+      "bytes": 130326,
+      "sha256": "aadc1369bcd203cd60c02da061ad04ae64d63e736a59b340b6568e8ed238a6d4"
+    },
+    "02-产品源代码/srs/tools/pages/p35.png": {
+      "bytes": 183670,
+      "sha256": "e3237d86e26fda0e883ca84230cc4fd01b835433a3bb9362add707ea5cb5f5e7"
+    },
+    "02-产品源代码/srs/tools/pages/p36.png": {
+      "bytes": 95028,
+      "sha256": "54e954df51f7ac016774e5300eabc1fa40cc60e25d87982a5ab000fce84aa1a6"
+    },
+    "02-产品源代码/srs/tools/pages/tpl_p1.png": {
+      "bytes": 160150,
+      "sha256": "4620518db375138a62d2b1aeb97e08284aba9c3e84d880f51159bcea36c643e1"
+    },
+    "02-产品源代码/srs/tools/pages/tpl_p2.png": {
+      "bytes": 180506,
+      "sha256": "ac685e41b5e47eca8c8d1970dc75b51d4ec54fa1dbec78f3aed76f43af221372"
+    },
+    "02-产品源代码/srs/tools/pages/tpl_p3.png": {
+      "bytes": 358452,
+      "sha256": "cd8a49c765e35b87494cb1fc76fb9abcead97b398a827f506c68c1da20e4d5ea"
+    },
+    "02-产品源代码/srs/tools/render_pdf.py": {
+      "bytes": 772,
+      "sha256": "8ca016629f35631d77096be8ed0263dead6d67bac6db398013a10843c55b099c"
+    },
+    "02-产品源代码/srs/tools/template.pdf": {
+      "bytes": 420050,
+      "sha256": "4aef7e32eadf9c15816af71a2c6f28df7da57a77743bddc2b938437d28a0f0a2"
+    },
+    "02-产品源代码/srs/图片1.png": {
+      "bytes": 232630,
+      "sha256": "57532460234fb3e3d96769e79fbdff695ac233f051f7cb8211327d774ab9310c"
+    },
+    "02-产品源代码/srs/电商商品评论数据挖掘与产品质量管理系统-软件需求规格说明书-模板编号版.docx": {
+      "bytes": 2058738,
+      "sha256": "378763e92f53d2c9f7e6f4c183e478c2d53463c01ff5a55f6cfd0a7b75b6f007"
+    },
+    "02-产品源代码/srs/电商商品评论数据挖掘与产品质量管理系统-软件需求规格说明书-模板编号版.pdf": {
+      "bytes": 2102667,
+      "sha256": "bc6df62722e33128c0e999df28a7647a1e283f6c09a8cff264ed9a27ff70f5db"
+    },
+    "02-产品源代码/srs/电商商品评论数据挖掘与产品质量管理系统-软件需求规格说明书.docx": {
+      "bytes": 1808189,
+      "sha256": "c8b0fc06851cc3e0013e69c9eb4901c556815f391f439fb1d21c44f9560d7435"
+    },
+    "02-产品源代码/srs/电商商品评论数据挖掘与产品质量管理系统-软件需求规格说明书.pdf": {
+      "bytes": 2097781,
+      "sha256": "ff67258fdbcfb916ff7f2e334bc62a89f130bdd653362f474c076107d59bea5d"
+    },
+    "02-产品源代码/srs/软件工程大作业说明书模版.doc": {
+      "bytes": 461357,
+      "sha256": "bdbcb799f9ed36e38cab366a0a5f2276ccf6fd23273be44acec3c14abf30eb3a"
+    },
+    "02-产品源代码/start-local.ps1": {
+      "bytes": 2865,
+      "sha256": "8ca3977f09d9f5476700b6b618acf46554580789b69d2e78b71ea8123e100fde"
+    },
+    "02-产品源代码/stop-local.ps1": {
+      "bytes": 671,
+      "sha256": "3969aad99d7607cf3b016c89478fe1a58f21ce2a0edf58ada249818eae6df9a4"
+    },
+    "02-产品源代码/tests/conftest.py": {
+      "bytes": 106,
+      "sha256": "5dddbdaf61be819266e66415b8868633f16769a1175a7ba62e25085baff665e3"
+    },
+    "02-产品源代码/tests/test_algorithms.py": {
+      "bytes": 1457,
+      "sha256": "bb548b24b0db6ae45ebc1fe9dd8da7042063306dd38e9b908af96700e587c1d7"
+    },
+    "02-产品源代码/tests/test_api_algo.py": {
+      "bytes": 556,
+      "sha256": "649737ac1d2ae9dd524cd69f0eba84cc3cb0d5cb4d47c11b9e5cdac61dd0cc2b"
+    },
+    "02-产品源代码/tests/test_qi.py": {
+      "bytes": 1346,
+      "sha256": "50cca8f846ed8e69a10cdad7c5d372162933cd03ed54dd8946c8a3c8b5aa4f9e"
+    },
+    "02-产品源代码/web/Dockerfile": {
+      "bytes": 247,
+      "sha256": "672641c91c469e0bdb29295ab9cc6e4bed2584834c38a22564f0e51d99cbe416"
+    },
+    "02-产品源代码/web/index.html": {
+      "bytes": 271,
+      "sha256": "5771bc44a5fdeda36849b22e9421fa843e87d456cfdbbef7794a8f879352eae3"
+    },
+    "02-产品源代码/web/nginx.conf": {
+      "bytes": 321,
+      "sha256": "dab8d49de18928d69f061f8158e0ec7c2b247d1f5498b1c7bf591802bf7639e5"
+    },
+    "02-产品源代码/web/package-lock.json": {
+      "bytes": 61454,
+      "sha256": "8182d535c84beffd13ebbb522d69033db79403743b8b65919d8f572ec480fed6"
+    },
+    "02-产品源代码/web/package.json": {
+      "bytes": 360,
+      "sha256": "b1f906e0e7c514d72b762e6e5e14b82b59ff07982a1460ff125a15b9e874847c"
+    },
+    "02-产品源代码/web/src/api/http.js": {
+      "bytes": 816,
+      "sha256": "9418350f1ab327358e27d1f23d2969f1598714a16064f853c17ab726b7566d81"
+    },
+    "02-产品源代码/web/src/App.vue": {
+      "bytes": 32515,
+      "sha256": "e61b42a93e6608d85c1472a818f11b8d0f3ce53c1adfad5d433a278c17b1c999"
+    },
+    "02-产品源代码/web/src/components/Chart.vue": {
+      "bytes": 705,
+      "sha256": "d66bdf3695995a109e1177c666c443de647f373f9d487e0677adf10b51198960"
+    },
+    "02-产品源代码/web/src/main.js": {
+      "bytes": 395,
+      "sha256": "5e39f743246360dece87df3a4ae1206b562e9d252dca7a58c1e091a19cfd53c1"
+    },
+    "02-产品源代码/web/src/style.css": {
+      "bytes": 8904,
+      "sha256": "963942747c9676cacf56a9419b63c82d0df4fa8c3fa9fd6cfc75e413bf143504"
+    },
+    "02-产品源代码/web/vite.config.js": {
+      "bytes": 362,
+      "sha256": "beb6fb973472f5bba5704a66d7ebc8b1815e073cc6d9212b078a1ab2f594b047"
+    },
+    "03-可运行成品/offline/data/seed/analysis.jsonl": {
+      "bytes": 47174092,
+      "sha256": "8e94ea03b61cdfc873701f5d7493654bcc45a64debd4a2fefcd70373fabb46ed"
+    },
+    "03-可运行成品/offline/data/seed/aspect_dict.json": {
+      "bytes": 4844,
+      "sha256": "859bb7e86d2072de192a71d70bfe0e9a5fcff9ec2de4714341ce788ecb603385"
+    },
+    "03-可运行成品/offline/data/seed/categories.csv": {
+      "bytes": 22818,
+      "sha256": "36a46ca31fbcf1f628ae0bd33dac9022fc4bd91fa969640ee63d1c15134d0392"
+    },
+    "03-可运行成品/offline/data/seed/category_dim_avg.csv": {
+      "bytes": 28542,
+      "sha256": "b6ad2406f7c20df9f7d38d30c403246d82ee95919775aa9a7e3a6637deb7e6d0"
+    },
+    "03-可运行成品/offline/data/seed/category_dim_avg.sql": {
+      "bytes": 33032,
+      "sha256": "257feca34963cbb97bb51aa4c91472f8ca3f201d09afa620790c789bf906f649"
+    },
+    "03-可运行成品/offline/data/seed/indices.jsonl": {
+      "bytes": 5169416,
+      "sha256": "1f2f8281a1b699c7907213518aff2130ca8454287f10a51c6ef4304c2c08ce82"
+    },
+    "03-可运行成品/offline/data/seed/manifest.json": {
+      "bytes": 394,
+      "sha256": "b2fe771e4fa62b1cc4fa2c10690be9ad13648b05328027807eac73568ed6d513"
+    },
+    "03-可运行成品/offline/data/seed/products.csv": {
+      "bytes": 85567,
+      "sha256": "444c2b6bf40814eb37ef79adb6a9b998a8ee0e95d4c73faf57995d40dce59221"
+    },
+    "03-可运行成品/offline/data/seed/reviews.csv": {
+      "bytes": 19561596,
+      "sha256": "ae48205a19becc20536cbbd3cf6cbb0193f22492bee376a3f73b17b6d1f4079d"
+    },
+    "03-可运行成品/offline/data/seed/scenarios.json": {
+      "bytes": 514,
+      "sha256": "78334cdddefad14747b1c1b0826b2e599f554bb959f403f50f493154d55f651c"
+    },
+    "03-可运行成品/offline/docker-compose.yml": {
+      "bytes": 1956,
+      "sha256": "d7872eb4ddce198a5e005437039f8bdd332851cac4c9f335012e2069776bad31"
+    },
+    "03-可运行成品/offline/seed.zip": {
+      "bytes": 12118927,
+      "sha256": "43a3f3947bec093404a42505a6e192dda84b099c58b415c2ca90be188296d5bf"
+    },
+    "03-可运行成品/offline/start.ps1": {
+      "bytes": 6982,
+      "sha256": "157ae5c50be0e3fe61334953fcb7215b776a09efb16d32cd79f5558292afaba8"
+    },
+    "03-可运行成品/offline/一键启动.cmd": {
+      "bytes": 125,
+      "sha256": "e0fc651c1b2ed3f1a85d61e337eb4dc619b5f19654daaaebfe1705a7060a1c82"
+    },
+    "03-可运行成品/offline/一键启动.ps1": {
+      "bytes": 6982,
+      "sha256": "157ae5c50be0e3fe61334953fcb7215b776a09efb16d32cd79f5558292afaba8"
+    },
+    "03-可运行成品/offline/三步启动.md": {
+      "bytes": 4401,
+      "sha256": "a87e3aeaaa8355b2481e6a8e51370a36bb7f44ceb0855da9d84457bcd84a12b1"
+    },
+    "03-可运行成品/offline/启动修复校验.json": {
+      "bytes": 452,
+      "sha256": "ed3dd9bd67c5e8cf5a930728b5f69efb15e2c2750e3228c543cc412844c362fd"
+    },
+    "03-可运行成品/offline/启动修复说明.md": {
+      "bytes": 863,
+      "sha256": "4bc7dc00db37e1dc2c24d7df3c4eb58dd1028ea98c25b64f72c2e7f82f60e30a"
+    },
+    "03-可运行成品/offline/启动脚本原版备份-20261211/docker-compose.yml": {
+      "bytes": 1806,
+      "sha256": "971e7ea152c7d284cf626468f315777b20752465975d97f497cf521e8d0e51ab"
+    },
+    "03-可运行成品/offline/启动脚本原版备份-20261211/一键启动.cmd": {
+      "bytes": 124,
+      "sha256": "9248a080b9e14fd58a4ae8deb11d0712c5a5df95a88ad556e15c421ffcb10fac"
+    },
+    "03-可运行成品/offline/启动脚本原版备份-20261211/一键启动.ps1": {
+      "bytes": 6380,
+      "sha256": "0d8ed359e2f863d8d0a8f834643f8f4b01ee76c39dbd91413df1cc5b90486c79"
+    },
+    "03-可运行成品/qr-images.tar": {
+      "bytes": 712344576,
+      "sha256": "398f3b3002a33511f8cbfab783b989090dc2b2771350dc8c9a98da51ca0be4a9"
+    },
+    "03-可运行成品/README.md": {
+      "bytes": 5225,
+      "sha256": "a16516e66b5f39d6dacb0c9ac31ec1ed5740752e178356628b52049bd4ff311f"
+    },
+    "04-测试与数据说明/annotation_quality.json": {
+      "bytes": 479,
+      "sha256": "a27b1e02e0ab43da48df871cec9326a4468c5546c4c246d9d81d8290c8c36060"
+    },
+    "04-测试与数据说明/bench-mysql-refresh.json": {
+      "bytes": 568,
+      "sha256": "ecd268fb2f1e4a1bc117fb5ac1beab0cbf9383d6ef674a71452989eea6073bee"
+    },
+    "04-测试与数据说明/bench-mysql.json": {
+      "bytes": 560,
+      "sha256": "46279fe213160705369020b545fcda91e6cd2aeadc667d04632151dd2b92a5a2"
+    },
+    "04-测试与数据说明/cross_domain_metrics.json": {
+      "bytes": 960,
+      "sha256": "a0024d61ff13ea49fe7e8f990d5d14a894e3b0931d55d65a3195853651becb32"
+    },
+    "04-测试与数据说明/dataset_check.json": {
+      "bytes": 283,
+      "sha256": "896d441c84fdd0c143c169cee8afc0cc7fa6da0ca3159ef25050e2dd0cdbfd75"
+    },
+    "04-测试与数据说明/metrics.json": {
+      "bytes": 9727,
+      "sha256": "753507deaa36b115f4b3084e0b4e9f685b20e515ac2310f56e57fde41c6b83bf"
+    },
+    "04-测试与数据说明/scenario_check.json": {
+      "bytes": 3371,
+      "sha256": "1dbebb0f6d5d63b3fa572e42cb9c19f8ee385892b9009f207aed90011563a9aa"
+    },
+    "04-测试与数据说明/training_metrics.json": {
+      "bytes": 979,
+      "sha256": "841effb8a307545b33ecc5285592efef396ca7997dd7bbd127e61e13babe191a"
+    },
+    "04-测试与数据说明/数据来源与合规.md": {
+      "bytes": 6216,
+      "sha256": "531826249b1650f3315297cae9db36bce19c874f7c871d4ab2953b0fed6fd1f7"
+    },
+    "04-测试与数据说明/测试报告.md": {
+      "bytes": 26175,
+      "sha256": "9d3ae6604406f635c508858a41202d5c780c98cd7601a90fa86cb800466f8093"
+    },
+    "SHA256SUMS.txt": {
+      "bytes": 955,
+      "sha256": "6f84f552dc91346003c3f5a8e199b4f56137b89b8e320ddc6923c39b639b5fdf"
+    }
+  }
+}

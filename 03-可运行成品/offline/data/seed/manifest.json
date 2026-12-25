@@ -1,0 +1,26 @@
+{
+  "source": "yf_amazon",
+  "products": 1120,
+  "reviews": 125720,
+  "demo_end": "2026-11-09",
+  "time_normalized": true,
+  "synthetic_suppliers": true,
+  "month_weights": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    3,
+    4,
+    6,
+    8,
+    10
+  ],
+  "original_start": "2001-11-25T00:00:00",
+  "original_end": "2014-01-08T00:00:00",
+  "seed": 42
+}

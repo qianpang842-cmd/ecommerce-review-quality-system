@@ -1,0 +1,15 @@
+# Local configuration and generated runtime files
+.env
+**/.env
+**/logs/
+**/runtime/
+**/__pycache__/
+**/.venv/
+**/.conda/
+**/node_modules/
+**/target/
+*.pyc
+*.pyo
+*.log
+# Large runnable image: provided with the complete submission in Releases
+03-可运行成品/qr-images.tar

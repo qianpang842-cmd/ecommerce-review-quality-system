@@ -1,0 +1,9 @@
+﻿# 校验值（SHA-256）
+# 用法：Windows PowerShell 里执行  Get-FileHash .\03-可运行成品\qr-images.tar -Algorithm SHA256
+# 与下表第一列比对；镜像包换过就重新算，不要沿用旧值。
+#
+# 哈希                                                             大小        文件
+378763E92F53D2C9F7E6F4C183E478C2D53463C01FF5A55F6CFD0A7B75B6F007          2 MB  01-设计说明书/电商商品评论数据挖掘与产品质量管理系统-软件需求规格说明书（最新版）.docx
+BC6DF62722E33128C0E999DF28A7647A1E283F6C09A8CFF264ED9A27FF70F5DB          2 MB  01-设计说明书/电商商品评论数据挖掘与产品质量管理系统-软件需求规格说明书（最新版）.pdf
+398F3B3002A33511F8CBFAB783B989090DC2B2771350DC8C9A98DA51CA0BE4A9      679.3 MB  03-可运行成品/qr-images.tar
+43A3F3947BEC093404A42505A6E192DDA84B099C58B415C2CA90BE188296D5BF       11.6 MB  03-可运行成品/offline/seed.zip

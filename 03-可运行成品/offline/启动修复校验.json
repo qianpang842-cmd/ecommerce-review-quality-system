@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-11",
+  "powershell_5_1_parse": "passed",
+  "hashes": {
+    "一键启动.cmd": "e0fc651c1b2ed3f1a85d61e337eb4dc619b5f19654daaaebfe1705a7060a1c82",
+    "一键启动.ps1": "157ae5c50be0e3fe61334953fcb7215b776a09efb16d32cd79f5558292afaba8",
+    "start.ps1": "157ae5c50be0e3fe61334953fcb7215b776a09efb16d32cd79f5558292afaba8",
+    "docker-compose.yml": "d7872eb4ddce198a5e005437039f8bdd332851cac4c9f335012e2069776bad31"
+  }
+}
